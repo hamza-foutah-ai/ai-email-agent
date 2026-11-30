@@ -1,0 +1,10 @@
+Mode: demo (rules + templates) | emails: 6
+
+✓ ready     sales_lead medium ar  طلب عرض سعر لنظام شات بوت
+✓ ready     sales_lead medium en  Pricing for AI training for 40 employees
+⚠ APPROVAL  complaint  high   ar  شكوى بخصوص التأخير
+⚠ APPROVAL  support    high   en  Chatbot not working since this morning
+✓ ready     invoice    medium ar  فاتورة شهر نوفمبر
+✓ ready     spam       low    en  You won $1,000,000!!!
+
+Drafts: /tmp/emailout/drafts/  |  Leads: /tmp/emailout/leads.csv  |  Report: /tmp/emailout/report.json
