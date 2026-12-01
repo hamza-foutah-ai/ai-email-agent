@@ -4,6 +4,8 @@ An agent that reads a company inbox, **understands each email (Arabic or English
 
 Built for small and mid-size companies in the GCC whose teams lose hours every day sorting email by hand and answer leads too late.
 
+**Demo video (1 min):** [watch the agent triage an inbox, capture leads and draft replies](docs/ai-email-agent-demo.mp4)
+
 ## What it does
 
 For every incoming email:
